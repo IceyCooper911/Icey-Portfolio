@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ICEY Portfolio",
+  "description": "A neo-futuristic minimal creative portfolio and digital narrative workspace for a luxury visual graphic designer named Tanmay Rajpoot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
